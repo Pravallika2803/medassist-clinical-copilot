@@ -238,6 +238,12 @@ Access the web interface at http://localhost:8000.📊 API Reference & Endpoints
 
 
 
+https://github.com/user-attachments/assets/4c38f26e-fcd2-40ee-9fe5-fef6a2a3e1c4
+
+
+
+
+
 
 
 
